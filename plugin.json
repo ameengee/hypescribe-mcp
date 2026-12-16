@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "HypeScribe",
+  "version": "1.0.0",
+  "description": "Transcribe audio and video with HypeScribe and work with the transcripts: the hosted MCP server plus skills for connecting and for using its tools.",
+  "author": {
+    "name": "HypeScribe",
+    "email": "support@hypescribe.com",
+    "url": "https://www.hypescribe.com"
+  },
+  "homepage": "https://app.hypescribe.com/llms.txt",
+  "repository": "https://github.com/ameengee/hypescribe-mcp",
+  "keywords": [
+    "transcription",
+    "speech-to-text",
+    "meetings",
+    "mcp"
+  ]
+}
