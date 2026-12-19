@@ -1,0 +1,29 @@
+{
+  "name": "hypescribe",
+  "displayName": "HypeScribe",
+  "version": "1.0.0",
+  "description": "Transcribe audio and video with HypeScribe, then search and read your transcripts, AI summaries and action items.",
+  "author": {
+    "name": "HypeScribe",
+    "email": "support@hypescribe.com"
+  },
+  "homepage": "https://www.hypescribe.com",
+  "repository": "https://github.com/ameengee/hypescribe-mcp",
+  "license": "UNLICENSED",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "hypescribe",
+    "transcription",
+    "speech-to-text",
+    "meeting notes",
+    "transcripts",
+    "summaries",
+    "action items",
+    "youtube",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": ["hypescribe", "transcription", "meetings", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
