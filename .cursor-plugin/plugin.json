@@ -9,7 +9,7 @@
   },
   "homepage": "https://www.hypescribe.com",
   "repository": "https://github.com/ameengee/hypescribe-mcp",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "logo": "assets/logo.png",
   "keywords": [
     "hypescribe",

@@ -6,7 +6,7 @@
   "homepage": "https://www.hypescribe.com",
   "repository": { "type": "git", "url": "git+https://github.com/ameengee/hypescribe-mcp.git" },
   "bugs": { "email": "support@hypescribe.com" },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "author": "HypeScribe <support@hypescribe.com>",
   "type": "module",
   "bin": { "hypescribe-mcp": "bin/hypescribe-mcp.js" },
