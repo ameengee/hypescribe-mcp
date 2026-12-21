@@ -11,7 +11,7 @@
   "type": "module",
   "bin": { "hypescribe-mcp": "bin/hypescribe-mcp.js" },
   "files": ["bin", "skills", "server.json", "plugin.json", "mcp.json", "README.md", "AGENTS.md"],
-  "engines": { "node": ">=18" },
-  "dependencies": { "mcp-remote": "^0.18.3" },
+  "engines": { "node": ">=20.18.1" },
+  "dependencies": { "mcp-remote": "0.18.4" },
   "mcpName": "com.hypescribe/mcp"
 }
