@@ -5,7 +5,7 @@
   "description": "Transcribe audio and video, then search and read transcripts, summaries and action items.",
   "version": "1.0.0",
   "websiteUrl": "https://www.hypescribe.com",
-  "repository": { "url": "https://github.com/ameengee/hypescribe-mcp", "source": "github" },
+  "repository": { "url": "https://github.com/Hypescribe/hypescribe-mcp", "source": "github" },
   "icons": [{ "src": "https://app.hypescribe.com/icon.png", "mimeType": "image/png", "sizes": ["600x600"] }],
   "remotes": [{ "type": "streamable-http", "url": "https://app.hypescribe.com/mcp" }],
   "packages": [

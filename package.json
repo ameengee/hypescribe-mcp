@@ -4,7 +4,7 @@
   "description": "MCP server for HypeScribe: transcribe audio and video, then search and read transcripts, summaries and action items. Connects to HypeScribe's hosted MCP server.",
   "keywords": ["mcp", "model-context-protocol", "transcription", "speech-to-text", "hypescribe", "meetings", "youtube"],
   "homepage": "https://www.hypescribe.com",
-  "repository": { "type": "git", "url": "git+https://github.com/ameengee/hypescribe-mcp.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/Hypescribe/hypescribe-mcp.git" },
   "bugs": { "email": "support@hypescribe.com" },
   "license": "MIT",
   "author": "HypeScribe <support@hypescribe.com>",
