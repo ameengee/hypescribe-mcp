@@ -1,5 +1,7 @@
 # HypeScribe MCP
 
+[![npm](https://img.shields.io/npm/v/hypescribe-mcp)](https://www.npmjs.com/package/hypescribe-mcp) [![skills.sh](https://skills.sh/b/hypescribe/hypescribe-mcp)](https://skills.sh/hypescribe/hypescribe-mcp)
+
 [HypeScribe](https://www.hypescribe.com) turns audio and video into searchable transcripts with AI summaries and action items. This repository is how AI agents and coding assistants connect to it.
 
 HypeScribe's MCP server is **hosted**. There is nothing to run:
