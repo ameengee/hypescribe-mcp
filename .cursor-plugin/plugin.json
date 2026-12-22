@@ -1,7 +1,7 @@
 {
   "name": "hypescribe",
   "displayName": "HypeScribe",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Transcribe audio and video with HypeScribe, then search and read your transcripts, AI summaries and action items.",
   "author": {
     "name": "HypeScribe",
