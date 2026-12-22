@@ -3,7 +3,7 @@
   "name": "com.hypescribe/mcp",
   "title": "HypeScribe",
   "description": "Transcribe audio and video, then search and read transcripts, summaries and action items.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://www.hypescribe.com",
   "repository": { "url": "https://github.com/Hypescribe/hypescribe-mcp", "source": "github" },
   "icons": [{ "src": "https://app.hypescribe.com/icon.png", "mimeType": "image/png", "sizes": ["600x600"] }],
@@ -13,7 +13,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "hypescribe-mcp",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "transport": { "type": "stdio" },
       "environmentVariables": [
         { "name": "HYPESCRIBE_AGENT_KEY", "description": "Optional agent key (hsk_...) instead of the browser sign-in", "isRequired": false, "isSecret": true }

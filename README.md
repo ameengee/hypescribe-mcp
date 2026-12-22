@@ -23,6 +23,18 @@ Streamable HTTP, OAuth 2.1 with PKCE (your client opens a browser once to sign i
 
 Full, per-client instructions: [setup skill](skills/hypescribe-setup/SKILL.md), or point your agent at <https://app.hypescribe.com/llms.txt>.
 
+## CLI
+
+`hypescribe-mcp` (also installed as `hypescribe`) is the official HypeScribe command-line tool for agents: it runs the MCP server over stdio and handles the sign-in.
+
+```
+npx -y hypescribe-mcp            # start the stdio MCP server
+npx -y hypescribe-mcp --help     # usage, environment variables, client config
+npx -y hypescribe-mcp --version
+```
+
+`HYPESCRIBE_AGENT_KEY=hsk_...` uses an agent key instead of the browser sign-in.
+
 ## What the tools do
 
 `transcribe_url` (YouTube, Zoom, Google Drive and 12 more platforms), `create_upload` + `start_transcription` (local files), `get_transcription_status`, `search`, `fetch`, `list_transcripts`, `list_folders`. How they fit together: [usage skill](skills/hypescribe-transcription/SKILL.md).
