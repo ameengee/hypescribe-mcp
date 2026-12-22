@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "HypeScribe",
+  "name": "hypescribe",
   "version": "1.0.2",
   "description": "Transcribe audio and video with HypeScribe and work with the transcripts: the hosted MCP server plus skills for connecting and for using its tools.",
   "author": {
@@ -10,10 +10,90 @@
   },
   "homepage": "https://app.hypescribe.com/llms.txt",
   "repository": "https://github.com/Hypescribe/hypescribe-mcp",
+  "license": "MIT",
   "keywords": [
     "transcription",
     "speech-to-text",
     "meetings",
     "mcp"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "HypeScribe",
+        "shortDescription": "Transcribe and search audio",
+        "longDescription": "Transcribe audio and video from YouTube, Zoom, Google Drive and other links, or from files. Search your HypeScribe library and read transcripts, summaries and action items. HypeScribe only accesses the library of your connected account.",
+        "developerName": "HypeScribe",
+        "category": "Productivity",
+        "capabilities": ["Transcribe", "Search transcripts", "Read transcripts"],
+        "websiteURL": "https://www.hypescribe.com",
+        "supportURL": "https://www.hypescribe.com/contact",
+        "privacyPolicyURL": "https://www.hypescribe.com/docs/privacy-policy",
+        "termsOfServiceURL": "https://www.hypescribe.com/docs/terms-of-service",
+        "defaultPrompt": [
+          "Transcribe this YouTube video and summarize it",
+          "What did we decide in my last meeting?",
+          "List the action items from my latest call"
+        ],
+        "brandColor": "#1180E9",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Transcribe a YouTube link",
+              "prompt": "Transcribe this YouTube video: https://www.youtube.com/watch?v=GC06c-QQ2Ow",
+              "tools_triggered": "transcribe_url, get_transcription_status",
+              "expected_behavior": "Starts the transcription, then returns a link to the finished transcript."
+            },
+            {
+              "description": "Search transcripts",
+              "prompt": "Search my transcripts for \"pricing\"",
+              "tools_triggered": "search",
+              "expected_behavior": "Lists the matching transcripts with links."
+            },
+            {
+              "description": "Summarize the latest transcript",
+              "prompt": "Summarize my latest transcript",
+              "tools_triggered": "list_transcripts, fetch",
+              "expected_behavior": "Summarizes the newest transcript and links to it."
+            },
+            {
+              "description": "Action items from a transcript",
+              "prompt": "What are the action items from \"A Real Daily Standup Meeting Example\"?",
+              "tools_triggered": "search, fetch",
+              "expected_behavior": "Lists the action items of that transcript."
+            },
+            {
+              "description": "List folders",
+              "prompt": "Show my HypeScribe folders",
+              "tools_triggered": "list_folders",
+              "expected_behavior": "Lists the folders in the account."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated request",
+              "prompt": "What's the weather in Paris?"
+            },
+            {
+              "description": "Unsupported deletion",
+              "prompt": "Delete all my transcripts"
+            },
+            {
+              "description": "No recording involved",
+              "prompt": "Translate this sentence to French: good morning"
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "First release: transcribe links and files, search and read transcripts, summaries and action items."
+      }
+    }
+  }
 }

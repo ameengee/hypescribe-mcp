@@ -1,6 +1,20 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
-    "hypescribe": { "type": "http", "url": "https://app.hypescribe.com/mcp", "placement": "server" }
+    "hypescribe": {
+      "type": "streamable-http",
+      "url": "https://app.hypescribe.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://app.hypescribe.com/api/oauth/authorize",
+            "tokenUrl": "https://app.hypescribe.com/api/oauth/token",
+            "registrationUrl": "https://app.hypescribe.com/api/oauth/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
   }
 }

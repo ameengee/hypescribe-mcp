@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hypescribe": { "type": "http", "url": "https://app.hypescribe.com/mcp", "placement": "server" }
+  }
+}
